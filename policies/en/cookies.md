@@ -15,7 +15,7 @@ To deliver a fast, consistent interface without flash of unstyled theme, we stor
 
 ## 2. Aggregated Analytics (Google Analytics 4)
 
-The main `anace.dev` website uses **Google Analytics 4** (`G-MNW1PXMKRW`) with IP anonymization enabled (`anonymize_ip: true`) solely to understand aggregated page visits and language preferences. We do not enable Google Signals or advertising personalization.
+The main `anace.dev` website uses **Google Analytics 4** with IP anonymization enabled (`anonymize_ip: true`) solely to understand aggregated page visits and language preferences. We do not enable Google Signals or advertising personalization.
 
 ## 3. Clearing Storage & Opt-Out
 

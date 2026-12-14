@@ -15,7 +15,7 @@ We build software with a **local-first** mindset. Unless a specific project expl
 
 - **Server access logs:** Standard HTTP request metadata (IP address, user-agent, requested path, timestamp) may be temporarily processed by our hosting infrastructure for security, rate-limiting, and reliability.
 - **Local browser storage:** Preferences such as light/dark theme (`app_theme`) or tool settings are stored locally in your browser and never transmitted to our servers.
-- **Aggregated analytics:** The main `anace.dev` site uses Google Analytics 4 (`G-MNW1PXMKRW`) with `anonymize_ip` enabled to measure aggregated page traffic. Individual local-first tools and extensions follow their own dedicated privacy policies.
+- **Aggregated analytics:** The main `anace.dev` site uses Google Analytics 4 with `anonymize_ip` enabled to measure aggregated page traffic. Individual local-first tools and extensions follow their own dedicated privacy policies.
 - **Direct contact:** If you email `contact@anace.dev`, we use your message solely to respond to your inquiry.
 
 ## 3. Third-Party Services

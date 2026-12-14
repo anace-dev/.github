@@ -15,7 +15,7 @@ ConstruÃ­mos software com foco **local-first**. Salvo quando um projeto exigir
 
 - **Logs de acesso do servidor:** Metadados padrÃ£o de requisiÃ§Ãµes HTTP (endereÃ§o IP, user-agent, caminho acessado, data/hora) podem ser processados temporariamente pela infraestrutura de hospedagem para seguranÃ§a, proteÃ§Ã£o contra abuso e estabilidade.
 - **Armazenamento local do navegador:** PreferÃªncias como tema claro/escuro (`app_theme`) ou configuraÃ§Ãµes de ferramentas ficam salvas apenas no seu navegador e nunca sÃ£o enviadas aos nossos servidores.
-- **MÃ©tricas agregadas:** O site principal `anace.dev` utiliza Google Analytics 4 (`G-MNW1PXMKRW`) com anonimizaÃ§Ã£o de IP para medir trÃ¡fego agregado de pÃ¡ginas. Ferramentas e extensÃµes local-first seguem suas polÃ­ticas dedicadas.
+- **MÃ©tricas agregadas:** O site principal `anace.dev` utiliza Google Analytics 4 com anonimizaÃ§Ã£o de IP para medir trÃ¡fego agregado de pÃ¡ginas. Ferramentas e extensÃµes local-first seguem suas polÃ­ticas dedicadas.
 - **Contato direto:** Caso vocÃª envie um e-mail para `contact@anace.dev`, utilizaremos sua mensagem exclusivamente para responder Ã  sua solicitaÃ§Ã£o.
 
 ## 3. ServiÃ§os de Terceiros

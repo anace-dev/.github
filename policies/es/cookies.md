@@ -15,7 +15,7 @@ Para ofrecer una interfaz rÃ¡pida y consistente sin parpadeos de tema al carga
 
 ## 2. AnalÃ­tica Agregada (Google Analytics 4)
 
-El sitio principal `anace.dev` utiliza **Google Analytics 4** (`G-MNW1PXMKRW`) con anonimizaciÃ³n de IP (`anonymize_ip: true`) Ãºnicamente para medir visitas agregadas por pÃ¡gina e idioma. No activamos Google Signals ni personalizaciÃ³n publicitaria.
+El sitio principal `anace.dev` utiliza **Google Analytics 4** con anonimizaciÃ³n de IP (`anonymize_ip: true`) Ãºnicamente para medir visitas agregadas por pÃ¡gina e idioma. No activamos Google Signals ni personalizaciÃ³n publicitaria.
 
 ## 3. Limpieza del Almacenamiento
 
