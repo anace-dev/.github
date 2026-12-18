@@ -10,6 +10,7 @@ Public Markdown mirror of **[anace.dev](https://anace.dev)** and official GitHub
 
 - [**tools**](projects/tools.md) — 89 offline browser utilities ([tools.anace.dev](https://tools.anace.dev))
 - [**captions**](projects/captions.md) — No-bot Meet & Teams caption transcriber for Chrome & Edge ([Chrome Web Store](https://chromewebstore.google.com/detail/captions-notas-de-reuni%C3%A3o/cajlgindbphlghjnncaielbkaeiohibk) · [GitHub](https://github.com/anace-dev/captions))
+- [**boards**](https://anace.dev/projects/boards/) — Self-hosted engineering canvas workspace, ERD modeler & flow diagrams ([GitHub](https://github.com/anace-dev/boards))
 
 ## Public Policies
 
