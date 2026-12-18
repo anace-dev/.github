@@ -2,8 +2,9 @@
 
 > **Transcribe Google Meet and Microsoft Teams from on-screen captions, with no bot in the call and no audio recording. Summaries, decisions, and action items with your own AI.**
 
-- **Repository:** [https://github.com/rodrigodanieli/TransCoder.ai](https://github.com/rodrigodanieli/TransCoder.ai)
-- **Releases:** [https://github.com/rodrigodanieli/TransCoder.ai/releases](https://github.com/rodrigodanieli/TransCoder.ai/releases)
+- **Chrome Web Store:** [Install on Chrome Web Store](https://chromewebstore.google.com/detail/captions-notas-de-reuni%C3%A3o/cajlgindbphlghjnncaielbkaeiohibk)
+- **Repository:** [https://github.com/anace-dev/captions](https://github.com/anace-dev/captions)
+- **Releases:** [https://github.com/anace-dev/captions/releases](https://github.com/anace-dev/captions/releases)
 - **Web Showcase:** [https://anace.dev/projects/captions/](https://anace.dev/projects/captions/) ([PT-BR](https://anace.dev/pt-br/projects/captions/) · [ES](https://anace.dev/es/projects/captions/))
 - **Privacy Policy:** [English](../policies/en/captions-privacy.md) · [Português](../policies/pt-br/captions-privacy.md) · [Español](../policies/es/captions-privacy.md)
 
@@ -24,7 +25,7 @@ There is **no bot** joining the meeting, **no audio capture**, and **no Captions
 
 ## How It Works
 
-1. **Install** the extension from [Releases](https://github.com/rodrigodanieli/TransCoder.ai/releases) or build from source (`Chrome Web Store` / `Edge Add-ons` coming soon).
+1. **Install** the extension directly from the [Chrome Web Store](https://chromewebstore.google.com/detail/captions-notas-de-reuni%C3%A3o/cajlgindbphlghjnncaielbkaeiohibk) (or build from source at [anace-dev/captions](https://github.com/anace-dev/captions)).
 2. **Join** a Google Meet or Microsoft Teams call in the browser and **turn on captions**.
 3. **Transcribe & mark** key moments automatically in the side panel.
 4. **Review** in Captions Studio: read the summary, chat with the transcript, export, or back up to Drive.

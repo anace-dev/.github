@@ -13,7 +13,7 @@ A single, fast home for the software built under [anace.dev](https://anace.dev) 
 | Project | Status | Description | Links |
 | :--- | :---: | :--- | :--- |
 | **tools** | `live` | 89 offline browser utilities for dev, text, security, design, PDF, image, and media — zero uploads, PWA-ready. | [Open App](https://tools.anace.dev) · [Overview](https://github.com/anace-dev/.github/blob/main/projects/tools.md) · [Privacy](https://github.com/anace-dev/.github/blob/main/policies/en/tools-privacy.md) |
-| **captions** | `live` | Chrome & Edge extension that transcribes Google Meet and Microsoft Teams from on-screen captions — no bot, no audio recording, BYOK AI. | [GitHub](https://github.com/rodrigodanieli/TransCoder.ai) · [Overview](https://github.com/anace-dev/.github/blob/main/projects/captions.md) · [Privacy](https://github.com/anace-dev/.github/blob/main/policies/en/captions-privacy.md) |
+| **captions** | `live` | Chrome & Edge extension that transcribes Google Meet and Microsoft Teams from on-screen captions — no bot, no audio recording, BYOK AI. | [Chrome Web Store](https://chromewebstore.google.com/detail/captions-notas-de-reuni%C3%A3o/cajlgindbphlghjnncaielbkaeiohibk) · [GitHub](https://github.com/anace-dev/captions) · [Overview](https://github.com/anace-dev/.github/blob/main/projects/captions.md) · [Privacy](https://github.com/anace-dev/.github/blob/main/policies/en/captions-privacy.md) |
 
 ---
 
